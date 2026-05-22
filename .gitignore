@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+
+.env
+auth.txt
+vpn_auth.txt
+phones.txt
